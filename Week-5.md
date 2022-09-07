@@ -1,6 +1,6 @@
 After we formed a team based on the similar domain, we posted our previous work to the Miro board to help us narrow down a specific domain. 
 
->insert image here
+![](https://drive.google.com/file/d/1afugOTD_EcgMfi_fL5lt-AF59Mbq4soL/view?usp=sharing)
 
 For now, we narrowed our domain and target audience as below:
 
