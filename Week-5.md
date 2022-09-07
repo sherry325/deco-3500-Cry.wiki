@@ -1,6 +1,6 @@
 After we formed a team based on the similar domain, we posted our previous work to the Miro board to help us narrow down a specific domain. 
 
-
+>insert image here
 
 For now, we narrowed our domain and target audience as below:
 
@@ -20,10 +20,10 @@ For the preliminary research in this stage, we planned to conduct surveys and in
 3. How often do you post, and why
 4. Why do you use social media, how do you feel before and after using it
 5. Sample posts to show and see how they categorise them
-> Use google slides
+* Use google slides
 6. What problems do you face while using social media
-> Mental
-> Emotional 
+* Mental
+* Emotional 
 7. What do you think would make social media applications better
 
 The questions above might change when actual interviewing and after we conduct first round base on the data we collect.
