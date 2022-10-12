@@ -1,1 +1,11 @@
-Welcome to the deco-3500-Cry wiki!
+Welcome to the Team Cry wiki!
+
+# Project Summary
+
+intro statement
+
+problem and past attempts
+
+our proposed solution 
+
+For more details on our design process and the various stages, please refer to the links on the sidebar. 
