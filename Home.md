@@ -8,4 +8,4 @@ problem and past attempts
 
 our proposed solution 
 
-For more details on our design process and the various stages, please refer to the links on the sidebar. 
+For more details on our design process and team allocation of tasks, please refer to the links on the sidebar. 
