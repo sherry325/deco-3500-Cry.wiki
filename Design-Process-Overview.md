@@ -4,9 +4,6 @@ Design concept
 Target audience
 University students
 
-Team collaboration
-(Miro, messenger, etc.)
-
 Research (heading)
 
 Literature review
@@ -34,7 +31,7 @@ We ran a sample user test with the help of our Figma prototype and a timer. The 
 6. We kept track of how much longer they were online, should the user choose to not close their social media application.
 
 Feedback and Findings:
-From the user test that we ran, we found out that 64% of the participants will put their phone down, or turn off their social media application when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. 
+From the user test that we ran, we found out that 64% of the participants will put their phone down, or turn off their social media application when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality between 12 of our participants, with 
 
 Conclusion
 
