@@ -12,9 +12,15 @@ Survey
 
 Interview
 
-Initial concept
+Weekly progress
+* based on weekly updates doc
 
-Feedback from concept proposal 
+Sprint
+* Goals and things we presented
+* What members worked on
+* Next steps (list individual tasks)
+* Tutor Feedback
+* Issues
 
 Framework
 
