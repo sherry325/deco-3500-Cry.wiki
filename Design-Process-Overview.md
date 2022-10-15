@@ -1,9 +1,6 @@
 Design concept 
 (state proposed solution)
 
-Target audience
-University students
-
 Research (heading)
 
 Literature review
