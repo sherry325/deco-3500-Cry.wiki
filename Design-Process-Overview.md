@@ -1,5 +1,6 @@
-## Design concept 
-Based on all the user research and literature research that we have made, we decided on a timer based application that tracks the users time used consecutively on social media applications. 
+## Problem Statement
+Our original domain chosen was Mental Health in Relation to Social Media Among University Students. With this rather broad domain, we had many directions we could have taken, and so to narrow the area of focus down we conducted interviews amongst our peers to find out more about their struggles with mental health and social media. After gathering our research points, we realized that the most prevalent issue that almost all of them suffered from is stress from the lack of time to complete assignments or other tasks they would like to do. We then focused our questioning to be based around the users issue of time, and managed to get further insight into the problem.
+![organized interview on miro](https://i.imgur.com/IYJKsQa.jpg)
 
 ## Research Gathered
 
