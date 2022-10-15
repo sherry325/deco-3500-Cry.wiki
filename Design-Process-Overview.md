@@ -1,27 +1,29 @@
-Design concept 
-(state proposed solution)
+## Design concept 
+Based on all the user research and literature research that we have made, we decided on a timer based application that tracks the users time used consecutively on social media applications. 
 
-Research (heading)
+## Research Gathered
 
-Literature review
+## Ideation Process
+Before deciding on the final idea, we went through multiple ideation processes. From each idea we had, we went to tutors on their thoughts and opinions on them, as well as our target users. 
+Here are some of our other design ideas, and their various reasons for why they were not achievable:
+* A self-screening app that decides based on how the user is feeling, recommends a set duration of time they should spend on social media.
+  * This idea is too ambitious as we are not professionals and do not know the human mind well enough to recommend them a suitable time.
+  * Limiting the user's screen time has already been done, so much so that most phones now have their own built in screen time feature
+* An animal collecting application that gives the users new and unique pets based on how long they were off social media.
+  * Another application like this already exist in the market.
+  * Tutors pointed out that our solution for social media addiction was to get them addicted on another application.
+* Make users experience on social media so bad that they turn off their phone and be productive
+  * Very hard to find that fine line between 'annoying our user group to turn off their phone' and 'deleting our plugin'
+  * Similar plugins for this design already exist.
+By this point, we realized we were not thinking like design students, solving one problem at a time, but like computing students, where we were trying to solve all of our users problems at once. 
 
-Survey
+## Final Design Concept
+Based on our research, user interviews and ideation evolution, we finally landed on a design concept that would work well with our specific user group.
 
-Interview
+## Framework
+The framework we used was 
 
-Weekly progress
-* based on weekly updates doc
-
-Sprint
-* Goals and things we presented
-* What members worked on
-* Next steps (list individual tasks)
-* Tutor Feedback
-* Issues
-
-Framework
-
-Prototypes
+## Prototypes
 
 [**Figma Prototype**](https://www.figma.com/proto/pNZEJ4TdotvATrkOWOhc25/DECO3500-High-Fidelity?node-id=8%3A47&scaling=scale-down&page-id=0%3A1&starting-point-node-id=8%3A47&show-proto-sidebar=1)
 
@@ -35,7 +37,5 @@ We ran a sample user test with the help of our Figma prototype and a timer. The 
 
 Feedback and Findings:
 From the user test that we ran, we found out that 64% of the participants will put their phone down, or turn off their social media application when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality between 12 of our participants, with 
-
-Conclusion
 
 References
