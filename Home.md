@@ -6,9 +6,12 @@ Through various discussions, our selected domain has become focused on time mana
 
 According to our collected target audience data (from surveys and interviews), research papers, and our own experiences as part of the target audience, we found that the main issue impeding productivity was that of spending too much time on apps, especially social media. User research noted that opening the app for a quick distraction often led to mindless scrolling, resulting in much more time spent on the app than intended. This cuts into the users' available time, causing them to stress about the decreased time they have available while also affecting their productivity and standard of work. 
 
-Through the course of the design process, our proposed solution is an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. The timer activates every time the user opens the app and measures the time spent consecutively on the app in one sitting, as opposed to a cumulative total throughout the day. Most existing applications and native screen time counters track cumulative time spent and user research indicated the underlying issue was mindless scrolling once the app was opened so we decided to track consecutive time to explore a different aspect to try improving productivity. Research shows that users prefer informational statistics as opposed to apps being blocked (**reference**), and our app follows this concept by simply alerting the user with a notification banner once the timer is exceeded. 
+# The Prototype
+
+Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
+
+The timer activates every time the user opens the app and measures the time spent consecutively on the app in one sitting. This differs to most existing applications and native screen time counters, which track the cumulative time spent throughout the day. Research shows that users prefer informational statistics as opposed to apps being blocked (reference), and our app follows this concept by simply alerting the user with a notification banner once the timer is exceeded. We decided to track consecutive time since our user research indicated the underlying issue was mindless scrolling once the app was opened and so we hoped that the usage of reminders would jar the user and increase awareness of their habits without being too intrusive and simply blocking the app entirely, which would result in a much more negative user experience. 
 
 
 
-For further details and a breakdown of team task allocations, please refer to the links on the sidebar.
 
