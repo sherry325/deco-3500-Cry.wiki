@@ -4,12 +4,6 @@ Our original domain chosen was Mental Health in Relation to Social Media Among U
 We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users stress levels.
 <insert image here>
 
-## Project Summary
-
-Through various discussions, our selected domain has become focused on time management skills for university students in relation to time spent on recreational applications. In this project we will integrate social and mobile technologies and concepts to facilitate and improve students' productivity by focusing on a specific aspect- increasing awareness of the time they spend on these apps. 
-
-According to our collected target audience data (from surveys and interviews), research papers, and our own experiences as part of the target audience, we found that the main issue impeding productivity was that of spending too much time on apps, especially social media. User research noted that opening the app for a quick distraction often led to mindless scrolling, resulting in much more time spent on the app than intended. This cuts into the users' available time, causing them to stress about the decreased time they have available while also affecting their productivity and standard of work. 
-
 ## The Prototype
 
 Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
