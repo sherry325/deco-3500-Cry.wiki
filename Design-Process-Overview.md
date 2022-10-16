@@ -4,14 +4,6 @@ Our original domain chosen was Mental Health in Relation to Social Media Among U
 We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users stress levels.
 <insert image here>
 
-## The Prototype
-
-Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
-
-The timer activates every time the user opens the app and measures the time spent consecutively on the app in one sitting. This differs to most existing applications and native screen time counters, which track the cumulative time spent throughout the day. Research shows that users prefer informational statistics as opposed to apps being blocked (reference), and our app follows this concept by simply alerting the user with a notification banner once the timer is exceeded. We decided to track consecutive time since our user research indicated the underlying issue was mindless scrolling once the app was opened and so we hoped that the usage of reminders would jar the user and increase awareness of their habits without being too intrusive and simply blocking the app entirely, which would result in a much more negative user experience. 
-
-To add in a social aspect, users can add friends and view and react to their friends’ daily goals on a bulletin board. This feature is intended to encourage users and give a sense of community. It may also further motivate users to accomplish their daily task by giving a sense of accountability as their friends will be able to see their goal once posted, though to reduce potential anxiety of not meeting a goal, their friends will not be able to see whether the daily task has been accomplished. To further increase engagement and appeal to those who like maintaining streaks, the current week of daily tasks and their progress will be displayed on the main page, along with the daily longest consecutive time spent on a tracked app to improve user awareness. By integrating these social and mobile concepts and technologies into the app, we hope that this app will increase user awareness of their time spent while giving a sense of community and thereby increase productivity and time management while decreasing potential anxiety. 
-
 ## Ideation Process
 Before deciding on the final idea, we went through multiple ideation processes. From each idea we had, we went to tutors on their thoughts and opinions on them, as well as our target users. 
 Here are some of our other design ideas, and their various reasons for why they were not achievable:
@@ -29,6 +21,14 @@ By this point, we realized we were not thinking like design students, solving on
 ## Final Design Concept
 Based on our research, user interviews and ideation evolution, we finally landed on a design concept that would work well with our specific user group.
 We learnt that setting a hard time limit for users online is not a very good long term solution, and that should users get upset and annoyed at our design and simply turn it off. We also learnt that users do wish to spend more time on things they like, such a hobbies and other activities, but simply lack time and motivation to do so. Therefore, we have designed a timer that tracks users time spent on social media consecutively, as well as a simple one task daily list that can be shared with friends. 
+
+## The Prototype
+
+Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
+
+The timer activates every time the user opens the app and measures the time spent consecutively on the app in one sitting. This differs to most existing applications and native screen time counters, which track the cumulative time spent throughout the day. Research shows that users prefer informational statistics as opposed to apps being blocked (reference), and our app follows this concept by simply alerting the user with a notification banner once the timer is exceeded. We decided to track consecutive time since our user research indicated the underlying issue was mindless scrolling once the app was opened and so we hoped that the usage of reminders would jar the user and increase awareness of their habits without being too intrusive and simply blocking the app entirely, which would result in a much more negative user experience. 
+
+To add in a social aspect, users can add friends and view and react to their friends’ daily goals on a bulletin board. This feature is intended to encourage users and give a sense of community. It may also further motivate users to accomplish their daily task by giving a sense of accountability as their friends will be able to see their goal once posted, though to reduce potential anxiety of not meeting a goal, their friends will not be able to see whether the daily task has been accomplished. To further increase engagement and appeal to those who like maintaining streaks, the current week of daily tasks and their progress will be displayed on the main page, along with the daily longest consecutive time spent on a tracked app to improve user awareness. By integrating these social and mobile concepts and technologies into the app, we hope that this app will increase user awareness of their time spent while giving a sense of community and thereby increase productivity and time management while decreasing potential anxiety. 
 
 ## Framework
 The framework we used was 
