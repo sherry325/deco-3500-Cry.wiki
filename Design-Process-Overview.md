@@ -1,8 +1,8 @@
-## Problem Statement
+## Problem Statement and Research
 Our original domain chosen was Mental Health in Relation to Social Media Among University Students. With this rather broad domain, we had many directions we could have taken, and so to narrow the area of focus down we conducted interviews amongst our peers to find out more about their struggles with mental health and social media. After gathering our research points, we realized that the most prevalent issue that almost all of them suffered from is stress from the lack of time to complete assignments or other tasks they would like to do. We then focused our questioning to be based around the users issue of time, and managed to get further insight into the problem.
 ![organized interview on miro](https://i.imgur.com/IYJKsQa.jpg)
-
-## Research Gathered
+We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users stress levels.
+<insert image here>
 
 ## Ideation Process
 Before deciding on the final idea, we went through multiple ideation processes. From each idea we had, we went to tutors on their thoughts and opinions on them, as well as our target users. 
@@ -20,6 +20,7 @@ By this point, we realized we were not thinking like design students, solving on
 
 ## Final Design Concept
 Based on our research, user interviews and ideation evolution, we finally landed on a design concept that would work well with our specific user group.
+We learnt that setting a hard time limit for users online is not a very good long term solution, and that should users get upset and annoyed at our design and simply turn it off. We also learnt that users do wish to spend more time on things they like, such a hobbies and other activities, but simply lack time and motivation to do so. Therefore, we have designed a timer that tracks users time spent on social media consecutively, as well as a simple one task daily list that can be shared with friends. 
 
 ## Framework
 The framework we used was 
