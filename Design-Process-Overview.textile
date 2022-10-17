@@ -32,8 +32,7 @@ To add in a social aspect, users can add friends and view and react to their fri
 
 ## Framework
 The framework we used was 
-![IMG_0332](https://user-images.githubusercontent.com/112046152/196257438-abd16cfe-827c-4273-9ec7-69df9087d436.jpeg)
-![Picture 1](https://user-images.githubusercontent.com/112046152/196257243-8862d5e8-e37d-4358-b89c-caf3c71d1c48.jpg)
+
 
 ## Prototypes
 
