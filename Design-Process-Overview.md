@@ -81,7 +81,11 @@ This is where users change the timer setting of each social media app, they can 
 
 <img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
 
-Users can only put down numbers as input, anything else will be considered an error. 
+Users can only put down numbers as input, anything else will be considered an error. After users input the time, they will see their changes being updated to the corresponding button:
+
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
+
+
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
