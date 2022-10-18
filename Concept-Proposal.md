@@ -1,6 +1,7 @@
+## Concept Proposal
 As part of the initial design process- we drafted a concept proposal (link below) where we defined our domain and problem space, proposed several potential prototypes, and concluded with a brief introduction of the team and our background. At the time, our domain was focused on mental health in relation to social media usage with a focus on university students, which was understandably quite broad, and we planned to explore the topic further through user research in the way of research papers, surveys, and interviews to identify a more specific area so that our proposed solution would be more focused and hopefully more effective than something that is too broad and generic. 
 
 [Finalised Concept Proposal](https://drive.google.com/file/d/1y8fhGYaSZN26SF2nK_D9TwEbDIgAPkW1/view?usp=sharing)
 
-# Feedback and next steps
+### Feedback and next steps
 Our proposal was not well- received, with feedback citing a lack of sufficient research and reflection. Moving forward, we plan to conduct more in-depth research on the topic and existing solutions to better understand our domain and evaluate the strengths, weaknesses, and effectiveness of the solutions. More research on our target audience will also allow us to better understand their behaviours and user requirements, which means our proposed solution will be better- targeted and be able to more effectively help our target audience.. In addition, we will also rethink our plan of work to create a more detailed outline so that we know the specifics on how we will decide between our current prototype ideas to deliver an effective, user- tested proof- of- concept prototype. 
