@@ -53,7 +53,7 @@ Our framework uses the term "Designing mobile experiences for collocated interac
 ![framework](https://i.imgur.com/QcgN7iL.png)
 
 ## Future Design Opportunities
-From our user test, we found other new ways to improve upon our design.
+From our user test, we found other new ways to improve our design.
 1. 
 
 References
