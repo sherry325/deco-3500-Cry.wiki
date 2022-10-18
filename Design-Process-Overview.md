@@ -16,6 +16,7 @@ Here are some of our other design ideas, and their various reasons for why they 
 * Make user's experience on social media so bad that they turn off their phones and be productive
   * Very hard to find that fine line between 'annoying our user group to turn off their phone' and 'deleting our plugin'
   * Similar plugins for this design already exist.
+
 By this point, we realized we were not thinking like design students, solving one problem at a time, but like computing students, where we were trying to solve all of our users' problems at once. <how to say we woke up from our stupidity and became smart and decided to brainstorm for better ideas>
 
 ## Final Design Concept
