@@ -1,3 +1,7 @@
+# Team Progress
+[View Weekly Progress](https://docs.google.com/document/d/e/2PACX-1vQYoD6WnYyKLKy0nB8tU5xpjS0nwClOfeeLOgtxq_Hu1YxYOWmdwdhnQvzvc2WEifI6SS_2v4RqBDMT/pub)
+
+# Task Allocation
 Team members were responsible for a variety of tasks throughout the process, with all members equally involved in initial research and user interviews and prototype designs and features. As the design process continued, members were assigned further tasks according to their specializations and strengths. 
 
 #### Yun-Yeh Tseng (Nicholas)
