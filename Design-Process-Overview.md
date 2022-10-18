@@ -53,6 +53,32 @@ From the user test we ran, we found that 64% of the participants will put their 
 Our framework uses the term "Designing mobile experiences for collocated interaction". Interactions are designed from four relational perspectives: social experiences, design perspectives of technology and artifacts, temporal experiences, and physical issues of space and motion. 
 ![framework](https://i.imgur.com/QcgN7iL.png)
 
+## Final prototype
+The final product consists of five pages, which are the following:
+
+1. Starting screen
+<img width="454" alt="image" src="https://user-images.githubusercontent.com/63574965/196460427-5b6b53e0-9f31-459a-a294-d79a0ea94307.png">
+
+This is the first screen users see, they can navigate to the next screen and start using the application by clicking the "Get Started!" button.
+
+2. Daily task
+<img width="452" alt="image" src="https://user-images.githubusercontent.com/63574965/196462369-b874cae5-ae56-402d-88af-f275bd0a1c72.png">
+
+This is where users can set their daily tasks, by clicking the add button in the top middle section, users will see the following screen, and they will be able to create a new task.
+
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196464826-1010b4e8-08f7-450c-9d8f-55b1030f31a5.png">
+
+After users typed in their tasks, they can click the save button, and they should be able to see their task being added to the top middle section, replacing the add button. They will also see two emojis followed by some numbers, this is the emoji reaction they received from their friends, which will be further explained in a later section. After the successful addition of a task, users should be seeing the following screen:
+
+<img width="449" alt="image" src="https://user-images.githubusercontent.com/63574965/196476320-10dc55c4-da66-40b8-b4ee-a157a2e221b6.png">
+
+Users can also see their previous tasks in the task history section, furthermore, as a reminder and inspiration, they can see the longest consecutive time of using an application in the bottom section. By pressing the "Change timer settings" button, users can navigate to the timer setting page.
+
+3. Timer setting
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
+
+This is where users change the timer setting of each social media app, they can set a goal on how long they want to not use the social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
+
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
 
