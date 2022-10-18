@@ -79,6 +79,8 @@ Users can also see their previous tasks in the task history section, furthermore
 
 This is where users change the timer setting of each social media app, they can set a goal on how long they want to not use the social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
 
+![image](https://user-images.githubusercontent.com/63574965/196486416-c7bd554b-7ccd-472e-905b-f2ebb2d9c50b.png)
+
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
 
