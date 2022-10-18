@@ -46,6 +46,7 @@ We ran a sample user test with the help of our Figma prototype and a timer. The 
 
 Feedback and Findings:
 From the user test we ran, we found that 64% of the participants will put their phones down or turn off their social media applications when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality among 12 of our participants, with 3 of them contacting their friends and asking if they wanted to spend the day with them. 10 of the participants who took part of the "Task" functionality completed their daily task, where the other 2 did not as they claimed they were too busy with assignments to leave the house.
+
 ![the flag used in user testing](https://i.imgur.com/rPM4jFz.jpg)
 
 ## Framework
