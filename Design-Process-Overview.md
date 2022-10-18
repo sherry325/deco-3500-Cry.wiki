@@ -55,6 +55,7 @@ Our framework uses the term "Designing mobile experiences for collocated interac
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
-1. 
+
+1. Positive reinforcement to keep users morale high
 
 References
