@@ -1,5 +1,4 @@
-# Concept Proposal
-As part of the initial design process- we drafted a concept proposal where we defined our domain and problem space, proposed several potential prototypes, and concluded with a brief introduction of the team and our background. 
+As part of the initial design process- we drafted a concept proposal (link below) where we defined our domain and problem space, proposed several potential prototypes, and concluded with a brief introduction of the team and our background. 
 
 [Finalised Concept Proposal](https://drive.google.com/file/d/1y8fhGYaSZN26SF2nK_D9TwEbDIgAPkW1/view?usp=sharing)
 
