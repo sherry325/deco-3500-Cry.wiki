@@ -85,7 +85,10 @@ Users can only put down numbers as input, anything else will be considered an er
 
 <img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
 
+4. Bulletin Board
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196492386-b58ad0f6-a569-41f8-80fe-789e942b990f.png">
 
+This is where users can view what their friends' daily task is. 
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
