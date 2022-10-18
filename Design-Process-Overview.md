@@ -45,7 +45,7 @@ From the user test we ran, we found that 64% of the participants will put their 
 ![the flag used in user testing](https://i.imgur.com/rPM4jFz.jpg)
 
 ## Framework
-The framework we used was 
+Our framework uses the term "Designing mobile experiences for collocated interaction". Interactions are designed from four relational perspectives: social experiences, design perspectives of technology and artifacts, temporal experiences, and physical issues of space and motion. 
 ![framework](https://i.imgur.com/QcgN7iL.png)
 
 ## Future Design Opportunities
