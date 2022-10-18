@@ -16,25 +16,18 @@ Here are some of our other design ideas, and their various reasons for why they 
 * Make user's experience on social media so bad that they turn off their phones and be productive
   * Very hard to find that fine line between 'annoying our user group to turn off their phone' and 'deleting our plugin'
   * Similar plugins for this design already exist.
-By this point, we realized we were not thinking like design students, solving one problem at a time, but like computing students, where we were trying to solve all of our users' problems at once. 
+By this point, we realized we were not thinking like design students, solving one problem at a time, but like computing students, where we were trying to solve all of our users' problems at once. <how to say we woke up from our stupidity and became smart and decided to brainstorm for better ideas>
 
 ## Final Design Concept
 Based on our research, user interviews and ideation evolution, we finally landed on a design concept that would work well with our specific user group.
 We learnt that setting a hard time limit for users online is not a very good long-term solution, and that should users get upset and annoyed at our design and simply turn it off. We also learnt that users do wish to spend more time on things they like, such as hobbies and other activities, but simply lack time and motivation to do so. Therefore, we have designed a timer that tracks users' time spent on social media consecutively, as well as a simple one-task daily list that can be shared with friends. 
 
 ## The Prototype
-
 Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
 
 The timer activates every time the user opens the app and measures the time spent consecutively on the app in one sitting. This differs from most existing applications and native screen time counters, which track the cumulative time spent throughout the day. Research shows that users prefer informational statistics as opposed to apps being blocked (reference), and our app follows this concept by simply alerting the user with a notification banner once the timer is exceeded. We decided to track consecutive time since our user research indicated the underlying issue was mindless scrolling once the app was opened and so we hoped that the usage of reminders would jar the user and increase awareness of their habits without being too intrusive and simply blocking the app entirely, which would result in a much more negative user experience. 
 
 To add a social aspect, users can add friends and view and react to their friends’ daily goals on a bulletin board. This feature is intended to encourage users and give a sense of community. It may also further motivate users to accomplish their daily tasks by giving a sense of accountability as their friends will be able to see their goals once posted, though to reduce potential anxiety of not meeting a goal, their friends will not be able to see whether the daily task has been accomplished. To further increase engagement and appeal to those who like maintaining streaks, the current week of daily tasks and their progress will be displayed on the main page, along with the daily longest consecutive time spent on a tracked app to improve user awareness. By integrating these social and mobile concepts and technologies into the app, we hope that this app will increase user awareness of their time spent while giving a sense of community and thereby increase productivity and time management while decreasing potential anxiety. 
-
-## Framework
-The framework we used was 
-
-
-## Prototypes
 
 [**Figma Prototype**](https://www.figma.com/proto/pNZEJ4TdotvATrkOWOhc25/DECO3500-High-Fidelity?node-id=8%3A47&scaling=scale-down&page-id=0%3A1&starting-point-node-id=8%3A47&show-proto-sidebar=1)
 
@@ -47,6 +40,14 @@ We ran a sample user test with the help of our Figma prototype and a timer. The 
 6. We kept track of how much longer they were online, should the user choose to not close their social media application.
 
 Feedback and Findings:
-From the user test we ran, we found that 64% of the participants will put their phones down or turn off their social media applications when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality among 12 of our participants, with 
+From the user test we ran, we found that 64% of the participants will put their phones down or turn off their social media applications when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality among 12 of our participants, with 3 of them contacting their friends and asking if they wanted to spend the day with them. 10 of the participants who took part of the "Task" functionality completed their daily task, where the other 2 did not as they claimed they were too busy with assignments to leave the house.
+
+## Framework
+The framework we used was 
+![framework](https://i.imgur.com/QcgN7iL.png)
+
+## Future Design Opportunities
+From our user test, we found other new ways to improve upon our design.
+1. 
 
 References
