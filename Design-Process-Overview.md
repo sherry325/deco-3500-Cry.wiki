@@ -77,7 +77,7 @@ Users can also see their previous tasks in the task history section, furthermore
 3. Timer setting
 <img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
 
-This is where users change the timer setting of each social media app, they can set a goal on how long they want to not use the social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
+This is where users change the timer setting of each social media app, they can set a goal on how long they want to receive the notification to take a break from social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
 
 <img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
 
