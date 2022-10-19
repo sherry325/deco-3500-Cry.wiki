@@ -47,7 +47,6 @@ We ran a sample user test with the help of our Figma prototype and a timer. The 
 Feedback and Findings:
 From the user test we ran, we found that 64% of the participants will put their phones down or turn off their social media applications when their time ran out. The remainder 36% of them continued to use it, with some excuses being that they had no urgent tasks at the moment, or that they were in the middle of watching a video and would stop after. We also tested the "Task" functionality among 12 of our participants, with 3 of them contacting their friends and asking if they wanted to spend the day with them. 10 of the participants who took part of the "Task" functionality completed their daily task, where the other 2 did not as they claimed they were too busy with assignments to leave the house.
 
-![the flag used in user testing](https://i.imgur.com/rPM4jFz.jpg)
 <img src="https://i.imgur.com/rPM4jFz.jpg" width="450">
 
 ## Framework
@@ -58,43 +57,43 @@ Our framework uses the term "Designing mobile experiences for collocated interac
 The final product consists of five pages, which are the following:
 
 1. Starting screen
-<img width="454" alt="image" src="https://user-images.githubusercontent.com/63574965/196460427-5b6b53e0-9f31-459a-a294-d79a0ea94307.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196460427-5b6b53e0-9f31-459a-a294-d79a0ea94307.png">
 
 This is the first screen users see, they can navigate to the next screen and start using the application by clicking the "Get Started!" button.
 
 2. Daily task
-<img width="452" alt="image" src="https://user-images.githubusercontent.com/63574965/196462369-b874cae5-ae56-402d-88af-f275bd0a1c72.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196462369-b874cae5-ae56-402d-88af-f275bd0a1c72.png">
 
 This is where users can set their daily tasks, by clicking the add button in the top middle section, users will see the following screen, and they will be able to create a new task.
 
-<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196464826-1010b4e8-08f7-450c-9d8f-55b1030f31a5.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196464826-1010b4e8-08f7-450c-9d8f-55b1030f31a5.png">
 
 After users typed in their tasks, they can click the save button, and they should be able to see their task being added to the top middle section, replacing the add button. They will also see two emojis followed by some numbers, this is the emoji reaction they received from their friends, which will be further explained in a later section. After the successful addition of a task, users should be seeing the following screen:
 
-<img width="449" alt="image" src="https://user-images.githubusercontent.com/63574965/196476320-10dc55c4-da66-40b8-b4ee-a157a2e221b6.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196476320-10dc55c4-da66-40b8-b4ee-a157a2e221b6.png">
 
 Users can also see their previous tasks in the task history section, furthermore, as a reminder and inspiration, they can see the longest consecutive time of using an application in the bottom section. By pressing the "Change timer settings" button, users can navigate to the timer setting page.
 
 3. Timer setting
-<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
 
 This is where users change the timer setting of each social media app, they can set a goal on how long they want to receive the notification to take a break from social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
 
-<img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
 
 Users can only put down numbers as input, anything else will be considered an error. After users input the time, they will see their changes being updated to the corresponding button:
 
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
 
 4. Bulletin Board
-<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196492386-b58ad0f6-a569-41f8-80fe-789e942b990f.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196492386-b58ad0f6-a569-41f8-80fe-789e942b990f.png">
 
 This is where users can view what their friends' daily task is. On each block, there are two emoji buttons in the bottom right corner, by clicking those buttons, users can send emoji reactions to their friends' tasks, which will increase the number that people could see under the daily task, next to the emoji icon. After the emoji are sent, they will turn into lighter color as they can only be sent once to per task.
 
 5. Friend List
-<img width="457" alt="image" src="https://user-images.githubusercontent.com/63574965/196571287-104eb77e-8d27-4333-a172-cfc77b23d28d.png">
+<img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196571287-104eb77e-8d27-4333-a172-cfc77b23d28d.png">
 
-This is where users can see all their friends, as well as adding friends throguh UID.
+This is where users can see all their friends, as well as adding friends through UID.
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
