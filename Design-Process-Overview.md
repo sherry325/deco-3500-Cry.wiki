@@ -75,21 +75,25 @@ After users typed in their tasks, they can click the save button, and they shoul
 Users can also see their previous tasks in the task history section, furthermore, as a reminder and inspiration, they can see the longest consecutive time of using an application in the bottom section. By pressing the "Change timer settings" button, users can navigate to the timer setting page.
 
 3. Timer setting
-<p float="left">
 <img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
-<img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
-<img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
-</p>
+
 This is where users change the timer setting of each social media app, they can set a goal on how long they want to not use the social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
 
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
 
 Users can only put down numbers as input, anything else will be considered an error. After users input the time, they will see their changes being updated to the corresponding button:
 
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
 
 4. Bulletin Board
 <img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196492386-b58ad0f6-a569-41f8-80fe-789e942b990f.png">
 
-This is where users can view what their friends' daily task is. 
+This is where users can view what their friends' daily task is. On each block, there are two emoji buttons in the bottom right corner, by clicking those buttons, users can send emoji reactions to their friends' tasks, which will increase the number that people could see under the daily task, next to the emoji icon. After the emoji are sent, they will turn into lighter color as they can only be sent once to per task.
+
+5. Friend List
+<img width="457" alt="image" src="https://user-images.githubusercontent.com/63574965/196571287-104eb77e-8d27-4333-a172-cfc77b23d28d.png">
+
+This is where users can see all their friends, as well as adding friends throguh UID.
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
