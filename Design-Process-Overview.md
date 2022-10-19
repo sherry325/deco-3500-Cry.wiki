@@ -75,14 +75,15 @@ After users typed in their tasks, they can click the save button, and they shoul
 Users can also see their previous tasks in the task history section, furthermore, as a reminder and inspiration, they can see the longest consecutive time of using an application in the bottom section. By pressing the "Change timer settings" button, users can navigate to the timer setting page.
 
 3. Timer setting
-<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png"><img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png"><img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
-
+<p float="left">
+<img width="451" alt="image" src="https://user-images.githubusercontent.com/63574965/196484581-046f8320-c907-4e2e-8e2c-a0a9cb4e8069.png">
+<img width="448" alt="image" src="https://user-images.githubusercontent.com/63574965/196487309-a6891cbc-0374-4f86-8446-8106109a21e1.png">
+<img width="450" alt="image" src="https://user-images.githubusercontent.com/63574965/196489016-6e883391-56f0-40bb-a6fa-117993f3e152.png">
+</p>
 This is where users change the timer setting of each social media app, they can set a goal on how long they want to not use the social media. They can change the time by clicking the time button at each row, and they should see a pop-up like an image shown below:
 
 
-
 Users can only put down numbers as input, anything else will be considered an error. After users input the time, they will see their changes being updated to the corresponding button:
-
 
 
 4. Bulletin Board
