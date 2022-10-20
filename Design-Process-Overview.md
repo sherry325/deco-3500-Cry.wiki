@@ -9,23 +9,19 @@ We also found research papers to help us find out more about the association bet
 ![review of research papers](https://i.imgur.com/QvZ9GSR.png)
 
 ## Ideation Process
-Before deciding on the final idea, we went through multiple ideation processes. From each idea we had, we went to tutors on their thoughts and opinions on them, as well as our target users. 
-Here are some of our other design ideas, and their various reasons for why they were not achievable:
-* A self-screening app that decides based on how the user is feeling, recommends a set duration of time they should spend on social media.
-  * This idea is too ambitious as we are not professionals and do not know the human mind well enough to recommend them a suitable time.
+Before deciding on the final idea, we went through multiple ideation processes, where we consulted our tutors and target users for feedback and opinions. Our initial ideas were all too broad and aimed to solve broad problems instead of a specific issue. Here are some of our design ideas, and their reasons for elimination:
+* A self-screening app that quizzes the user before recommending a max amount of time to spend on social media.
+  * Too ambitious as we are not professionals and do not have the relevant background to recommend them a suitable time.
   * Limiting the user's screen time has already been done, so much so that most phones now have their own built-in screen time feature
 * An animal collecting application that gives users new and unique pets based on how long they were off social media.
   * Another application like this already exists in the market.
   * Tutors pointed out that our solution for social media addiction was to get them addicted to another application.
-* Make user's experience on social media so bad that they turn off their phones and be productive
+* Make user's experience on social media so bad that they turn off their phones and be productive (e.g. gradually blurring screen as they continue scrolling)
   * Very hard to find that fine line between 'annoying our user group to turn off their phone' and 'deleting our plugin'
   * Similar plugins for this design already exist.
 
-By this point, we realized we were not thinking like design students, solving one problem at a time, but like computing students, where we were trying to solve all of our users' problems at once. <how to say we woke up from our stupidity and became smart and decided to brainstorm for better ideas>
-
 ## Final Design Concept
-Based on our research, user interviews and ideation evolution, we finally landed on a design concept that would work well with our specific user group.
-We learnt that setting a hard time limit for users online is not a very good long-term solution, and that should users get upset and annoyed at our design and simply turn it off. We also learnt that users do wish to spend more time on things they like, such as hobbies and other activities, but simply lack time and motivation to do so. Therefore, we have designed a timer that tracks users' time spent on social media consecutively, as well as a simple one-task daily list that can be shared with friends. 
+Combining all our feedback from our design process, we finally landed on a design concept that would work well with our specific user group. We learnt that setting a hard time limit for users online is not a very good long-term solution since users would get annoyed and eventually stop using the app. We also learnt that users do wish to spend more time on things they like, such as hobbies and other activities, but simply lack time and motivation to do so. Therefore, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals.
 
 ## The Prototype
 Through the course of the design process, our proposed solution has evolved to become an app called “Task, Time, Together” which lets users set timers for social media and set daily goals. 
@@ -101,5 +97,3 @@ From our user test, we found other new ways to improve our design.
 1. Implement the notification to our application
 2. Instead of only letting users set one task, let users choose how many task they want to complete for the day
 3. Add a daily summary so that users can have intuitive & visual feedback on their time allocation for the day.
-
-References
