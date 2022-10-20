@@ -93,11 +93,13 @@ This is where users can view what their friends' daily task is. On each block, t
 5. Friend List
 <img width="250" alt="image" src="https://user-images.githubusercontent.com/63574965/196571287-104eb77e-8d27-4333-a172-cfc77b23d28d.png">
 
-This is where users can see all their friends, as well as adding friends through UID.
+This is where users can see all their friends, as well as add friends through UID.
 
 ## Future Design Opportunities
 From our user test, we found other new ways to improve our design.
 
-1. Positive reinforcement to keep users morale high
+1. Implement the notification to our application
+2. Instead of only letting users set one task, let users choose how many task they want to complete for the day
+3. Add a daily summary so that users can have intuitive & visual feedback on their time allocation for the day.
 
 References
