@@ -15,6 +15,7 @@ Team members were responsible for a variety of tasks throughout the process, wit
 #### Emily Ng Shao Yih
 * Initial research and user interviews
 * Concept design and prototype layout designs
+* Weekly progress documentation
 * Figma Prototype Development
 * Prototype user testing and evaluation
 * Demo of the simulated application
@@ -37,6 +38,7 @@ Team members were responsible for a variety of tasks throughout the process, wit
 
 #### Xinruo Wang (Sherry)
 * Initial research and user interviews
+* Weekly progress documentation
 * Concept design and prototype layout designs
 * Prototype user testing and evaluation
 * User feedback data analysis
