@@ -27,10 +27,6 @@ Team members were responsible for a variety of tasks throughout the process, wit
 * Prototype user testing and evaluation
 
 #### Jeongwoo Kim 
-* Initial research and user interviews
-* Weekly progress documentation
-* Concept design and prototype layout designs
-* Prototype user testing and evaluation
 
 #### Qianqian Li (Camille)
 * Initial research and user interviews
