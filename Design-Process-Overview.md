@@ -5,9 +5,9 @@ According to our collected target audience data (image below-left), research pap
 
 ![organized interview on miro](https://i.imgur.com/IYJKsQa.jpg)
 
-We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users' stress levels. Some of the research papers we looked through are below:  
+We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users' stress levels. Some of the research papers we looked through are below, though details can be seen in the Research page in the wiki:  
 
-![review of research papers](https://i.imgur.com/QvZ9GSR.png)
+![review of research papers](https://i.imgur.com/d22lgFY.png)
 
 ## Ideation Process
 Before deciding on the final idea, we went through multiple ideation processes, where we consulted our tutors and target users for feedback and opinions. Our initial ideas were all too broad and aimed to solve broad problems instead of a specific issue. Here are some of our design ideas, and their reasons for elimination:
