@@ -1,4 +1,4 @@
-# Academic Research
+# Academic Papers
 ![review of research papers](https://i.imgur.com/QvZ9GSR.png)
 
 # User Research
