@@ -1,5 +1,6 @@
 # Weekly Progress
-This document clearly shows our progress throughout the semester as a team.
+This document clearly shows our progress throughout the semester as a team.  
+
 [View Weekly Progress](https://docs.google.com/document/d/e/2PACX-1vQYoD6WnYyKLKy0nB8tU5xpjS0nwClOfeeLOgtxq_Hu1YxYOWmdwdhnQvzvc2WEifI6SS_2v4RqBDMT/pub)
 
 # Task Allocation
