@@ -5,7 +5,7 @@ According to our collected target audience data (image below-left), research pap
 
 ![organized interview on miro](https://i.imgur.com/IYJKsQa.jpg)
 
-We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users' stress levels. Some of the research papers we looked through are below, though details can be seen in the Research page in the wiki:  
+We also found research papers to help us find out more about the association between social media and procrastination, with the key takeaway being that a decrease in social media usage increases productivity, but also increases users' stress levels. Some of the research papers we looked through are below, with more detailed summaries available in the <a href="https://github.com/sherry325/deco-3500-Cry/wiki/Research#key-academic-papers">Research page</a> in the wiki:  
 
 ![review of research papers](https://i.imgur.com/d22lgFY.png)
 
