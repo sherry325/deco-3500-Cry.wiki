@@ -1,4 +1,4 @@
-# Academic Papers
+# Key Academic Papers
 
 **“Your Screen-Time App Is Keeping Track”: Consumers Are Happy to Monitor but Unlikely to Reduce Smartphone Usage**  
 https://www.journals.uchicago.edu/doi/full/10.1086/714365
