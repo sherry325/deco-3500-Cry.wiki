@@ -1,6 +1,6 @@
 # Academic Papers
 
-**“Your Screen-Time App Is Keeping Track”: Consumers Are Happy to Monitor but Unlikely to Reduce Smartphone Usage**
+**“Your Screen-Time App Is Keeping Track”: Consumers Are Happy to Monitor but Unlikely to Reduce Smartphone Usage**  
 https://www.journals.uchicago.edu/doi/full/10.1086/714365
 
 Study 1, a longitudinal field study, shows that screen-time tracking improves digital self-awareness but that it is less likely to lead to a reduction of mobile usage. The results also reveal a small negative association between smartphone usage and performance at university. Study 2, an online experiment uncovers that consumers prefer informational tracking over more restrictive alternatives (blocking, digital nudges), despite evaluating it as less effective for reducing screen time—especially those highest in smartphone dependence. 
